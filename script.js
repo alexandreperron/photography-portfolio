@@ -46,7 +46,9 @@ const translations = {
         'blog.video2.title': 'La photo de bord de mer',
         'blog.video2.desc': 'Une discussion technique avec exemples photo, sur la photographie au bord de la mer.',
         'blog.video3.title': '10 photos - 1 endroit - 1 lentille fixe',
-        'blog.video3.desc': "Défi d'une soirée: 10 photos à un seul endroit avec une seule lentille à focale fixe."
+        'blog.video3.desc': "Défi d'une soirée: 10 photos à un seul endroit avec une seule lentille à focale fixe.",
+        'blog.video4.title': 'Photographier l\'arrivée de l\'hiver | Nikkor Z 24-120 f/4 S',
+        'blog.video4.desc': "Documenter mon approche photographique lors d'une courte randonnée, à l'arrivée de l'hiver."
     }
 };
 
